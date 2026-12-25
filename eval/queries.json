@@ -1,0 +1,176 @@
+[
+ {
+  "query": "2 BHK in Powai under 80k near the metro",
+  "tag": "near_metro",
+  "filters": {
+   "locality": "Powai",
+   "bhk": 2,
+   "max_rent": 80000
+  }
+ },
+ {
+  "query": "quiet 1bhk in Andheri West below 45k",
+  "tag": "quiet",
+  "filters": {
+   "locality": "Andheri West",
+   "bhk": 1,
+   "max_rent": 45000
+  }
+ },
+ {
+  "query": "furnished 2 BHK in Thane West, I have a dog",
+  "tag": "pet_friendly",
+  "filters": {
+   "locality": "Thane West",
+   "bhk": 2,
+   "furnishing": "furnished"
+  }
+ },
+ {
+  "query": "1 BHK under 30000 with lots of sunlight",
+  "tag": "sunlight",
+  "filters": {
+   "bhk": 1,
+   "max_rent": 30000
+  }
+ },
+ {
+  "query": "3bhk in Bandra West with a sea view",
+  "tag": "sea_view",
+  "filters": {
+   "locality": "Bandra West",
+   "bhk": 3
+  }
+ },
+ {
+  "query": "flat with a gym in Malad West under 50k",
+  "tag": "gym",
+  "filters": {
+   "locality": "Malad West",
+   "max_rent": 50000
+  }
+ },
+ {
+  "query": "semi-furnished 2 bhk in Chembur, I work from home",
+  "tag": "work_from_home",
+  "filters": {
+   "locality": "Chembur",
+   "bhk": 2,
+   "furnishing": "semi-furnished"
+  }
+ },
+ {
+  "query": "family friendly 3 BHK in Mulund West below 75k",
+  "tag": "family",
+  "filters": {
+   "locality": "Mulund West",
+   "bhk": 3,
+   "max_rent": 75000
+  }
+ },
+ {
+  "query": "unfurnished 1 BHK in Vashi under 25k",
+  "tag": "quiet",
+  "filters": {
+   "locality": "Vashi",
+   "bhk": 1,
+   "max_rent": 25000,
+   "furnishing": "unfurnished"
+  }
+ },
+ {
+  "query": "two bedroom place in Goregaon East, budget 55 thousand",
+  "tag": null,
+  "filters": {
+   "bhk": 2,
+   "locality": "Goregaon East",
+   "max_rent": 55000
+  }
+ },
+ {
+  "query": "I can spend at most 35k for a single bedroom in Borivali West",
+  "tag": null,
+  "filters": {
+   "bhk": 1,
+   "locality": "Borivali West",
+   "max_rent": 35000
+  }
+ },
+ {
+  "query": "somewhere peaceful, 2bhk, not more than 60k",
+  "tag": "quiet",
+  "filters": {
+   "bhk": 2,
+   "max_rent": 60000
+  }
+ },
+ {
+  "query": "looking in Lower Parel for a 1 bhk, rent up to 1 lakh",
+  "tag": null,
+  "filters": {
+   "bhk": 1,
+   "locality": "Lower Parel",
+   "max_rent": 100000
+  }
+ },
+ {
+  "query": "my cat and I need a studio-sized 1BHK in Andheri East under 40k",
+  "tag": "pet_friendly",
+  "filters": {
+   "bhk": 1,
+   "locality": "Andheri East",
+   "max_rent": 40000
+  }
+ },
+ {
+  "query": "Powai 3 bedroom, fully furnished, no budget limit",
+  "tag": null,
+  "filters": {
+   "bhk": 3,
+   "locality": "Powai",
+   "furnishing": "furnished"
+  }
+ },
+ {
+  "query": "anything near a train or metro below 28,000",
+  "tag": "near_metro",
+  "filters": {
+   "max_rent": 28000
+  }
+ },
+ {
+  "query": "we have two kids and want a 3bhk in Thane",
+  "tag": "family",
+  "filters": {
+   "bhk": 3,
+   "locality": "Thane West"
+  }
+ },
+ {
+  "query": "bright 2 bhk in bandra under 1.2 lakh",
+  "tag": "sunlight",
+  "filters": {
+   "bhk": 2,
+   "locality": "Bandra West",
+   "max_rent": 120000
+  }
+ },
+ {
+  "query": "1 bhk, 40k max, somewhere I can exercise",
+  "tag": "gym",
+  "filters": {
+   "bhk": 1,
+   "max_rent": 40000
+  }
+ },
+ {
+  "query": "empty flat, 2 BHK, Malad West, under 50k",
+  "tag": null,
+  "filters": {
+   "bhk": 2,
+   "locality": "Malad West",
+   "max_rent": 50000,
+   "furnishing": "unfurnished"
+  }
+ }
+]
